@@ -1,177 +1,354 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>United High Performance Team</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swiss UHP Team – Taekwondo For All</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<!-- ═══ TOP NAV ═══ -->
-<header class="topnav">
-  <div class="logo">
-    <div class="logo-icon"><span>U</span></div>
-    <span style="font-family:var(--font-heading);font-size:18px;letter-spacing:0.05em;text-transform:uppercase;">UHP Team</span>
-  </div>
-  <nav>
-    <a href="#">Über uns</a>
-    <a href="#">Leistungen</a>
-    <a href="#">Kontakt</a>
-  </nav>
-  <span class="lang">DE</span>
-</header>
+  <!-- ═══ NAVIGATION HEADER ═══ -->
+  <header class="main-header">
+    <div class="header-container">
+      <a href="#" class="brand-logo">
+        <img src="uhp-logo.png" alt="Swiss UHP Team Logo" class="logo-img">
+      </a>
 
-<!-- ═══ HERO ═══ -->
-<section class="hero">
-  <div class="hero-bg"></div>
-  <div class="hero-content">
-    <div class="hero-tag">Taekwondo Schweiz</div>
-    <h1 class="hero-title">United High<br>Performance<br>Team</h1>
-    <p class="hero-subtitle">Weltklasse Trainings- und Wettkampfstruktur<br>Athleten. Trainer. Gemeinsam.</p>
-    <a href="#" class="btn">Team entdecken</a>
-  </div>
-</section>
+      <!-- Hamburger Menu Button -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
 
-<!-- ═══ INTRO ═══ -->
-<section class="section">
-  <div class="section-label">Wir sind</div>
-  <h2 class="section-title">Starke Athlet:innen.<br><em>Bewährte Struktur.</em></h2>
-  <div class="section-body">
-    <p>Das Swiss Taekwondo Team bietet optimale internationale Trainingsstrukturen. Unsere Grundlage: Weltklasse-Methodik verbunden mit modernster Technologie, die Athletinnen und Athleten systematisch an die Weltspitze führt.</p>
-    <p>Wir bauen auf einem ganzheitlichen Ansatz auf – von der frühen Förderung bis zur Elite-Karriere. Hier findest du eine starke Gemeinschaft, professionelle Begleitung und die bestmöglichen Rahmenbedingungen.</p>
-  </div>
-</section>
+      <!-- Desktop & Mobile Navigation Links -->
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="#ausgangslage" class="nav-link">Ausgangslage</a></li>
+          <li><a href="#ziel" class="nav-link">Ziel</a></li>
+          <li><a href="#ethik" class="nav-link">Ethik</a></li>
+          <li><a href="#benefits" class="nav-link">Benefits</a></li>
+          <li><a href="#engagement" class="nav-link">Engagement</a></li>
+        </ul>
+        <div class="nav-external">
+          <a href="https://taekwondo.ch" target="_blank" rel="noopener" class="ext-link">Swiss Taekwondo <span class="arrow">↗</span></a>
+          <a href="https://taekwondobern.ch" target="_blank" rel="noopener" class="ext-link">Taekwondo Bern <span class="arrow">↗</span></a>
+          <div class="lang-selector">
+            <span class="lang-label">Deutsch</span>
+            <svg class="globe-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
 
-<!-- ═══ EIN TEAM ═══ -->
-<section class="section section-gray">
-  <div class="section-label">Unser Ansatz</div>
-  <h2 class="section-title">Ein Team.<br><em>Ohne Wenn und Aber.</em></h2>
-  <div class="section-body">
-    <p>Das UHP Team schafft einzigartige, leistungssteigernde Rahmenbedingungen für Athletinnen und Athleten mit der Ambition, international zu performen.</p>
-    <p>Das Ziel: ein Topteam, schnellere Stärkung, klare Verantwortung für gemeinsame Erfolge.</p>
-  </div>
-  <ul class="feature-list">
-    <li>Einzigartige, leistungssteigernde Aufbauten der spezifischen Kraft</li>
-    <li>Gezielte Vorbereitung auf die internationalen Wettkämpfe</li>
-    <li>Individuelle Trainingspläne für maximale Progression</li>
-    <li>Ganzheitliche Entwicklung von Kopf bis Fuß</li>
-  </ul>
-</section>
+  <!-- ═══ HERO SECTION ═══ -->
+  <section class="hero-section">
+    <div class="hero-grid">
+      <!-- Left Hero Text Column (Black background) -->
+      <div class="hero-text-container">
+        <div class="hero-text-content">
+          <div class="hero-badge-wrapper">
+            <span class="hero-badge">SWISS TAEKWONDO REFUGEE TEAM</span>
+          </div>
+          <h1 class="hero-title">United High<br>Performance<br>Team</h1>
+          <p class="hero-subtitle">Chancen durch Sport. Würde durch Wettkampf.<br>Ein Team, das Grenzen überwindet.</p>
+          <a href="#kontakt" class="btn btn-red">Team unterstützen</a>
+        </div>
+      </div>
+      <!-- Right Hero Media Column -->
+      <div class="hero-media-container">
+        <img src="taekwondo_hero.jpg" alt="Taekwondo High Performance Action Shot" class="hero-image">
+      </div>
+    </div>
+  </section>
 
-<!-- ═══ LEISTUNG & VERANTWORTUNG ═══ -->
-<section class="section">
-  <div class="section-label">Haltung</div>
-  <h2 class="section-title">Leistung und Verantwortung.<br><em>Bewährte Struktur.</em></h2>
-  <div class="section-body">
-    <p>Swiss Taekwondo betreibt seit vielen Jahren erfolgreich ein internationales Leistungssystem. Unsere Athlet:innen bringen monatlich die Leistung, die wir gemeinsam im Training erarbeiten.</p>
-  </div>
-  <div class="grundsatze">
-    <h4>Die Grundsätze</h4>
-    <ol>
-      <li>Leistung ohne Kompromisse</li>
-      <li>Ehrliche Kommunikation</li>
-      <li>Teamgeist vor Einzelinteresse</li>
-      <li>Kontinuierliche Weiterentwicklung</li>
-      <li>Respekt und Fairness</li>
-    </ol>
-  </div>
-</section>
+  <!-- ═══ SECTION: AUSGANGSLAGE ═══ -->
+  <section id="ausgangslage" class="section section-light section-split">
+    <div class="container split-grid">
+      <div class="col-left">
+        <span class="section-tag">AUSGANGSLAGE</span>
+        <h2 class="section-heading">Starke Athleten.<br>Schwache Strukturen.</h2>
+      </div>
+      <div class="col-right text-muted-wrapper">
+        <p>Swiss Taekwondo fördert zahlreiche internationale Spitzensportler:innen, darunter Flüchtlinge, Menschen mit Migrationshintergrund, die entscheidend zum Leistungsniveau des nationalen Trainingsbetriebs beitragen. Für sie fehlt bisher eine klare Unterstützungsstruktur.</p>
+        <p>Das Hochleistungssystem von Swiss Taekwondo – der HUB – richtet sich primär an Schweizer Nationalkader-Athlet:innen. Gleichzeitig trainieren im selben Umfeld zahlreiche internationale Athlet:innen als Trainingspartner:innen, Coaches und Leistungsträger. Ihre Unterstützung erfolgte bisher informell – ein Zustand, der weder fair noch nachhaltig ist.</p>
+      </div>
+    </div>
+  </section>
 
-<!-- ═══ RED BLOCK ═══ -->
-<section class="red-block">
-  <div class="section-label">Bewerbung</div>
-  <h2 class="section-title">Sei der Unterschied.</h2>
-  <div class="section-body">
-    <p>Das UHP Team sucht hochmotivierte Athletinnen und Athleten, die bereit sind, den nächsten Schritt zu gehen.</p>
-  </div>
-  <div class="social-strip">
-    <div class="social-icon">f</div>
-    <div class="social-icon">&#128247;</div>
-    <span class="social-label">Folge uns auf Social Media</span>
-  </div>
-  <div class="cta-form">
-    <p class="cta-form-label">Bewerbung einreichen</p>
-    <input type="email" placeholder="Deine E-Mail-Adresse" class="cta-input">
-    <a href="#" class="btn btn-outline btn-block">Jetzt bewerben</a>
-  </div>
-</section>
+  <!-- ═══ SECTION: ZIEL ═══ -->
+  <section id="ziel" class="section section-white section-split">
+    <div class="container split-grid">
+      <!-- Left side: text & card -->
+      <div class="col-left col-flex-start">
+        <p class="lead-text">Das United High Performance Team schafft einen klaren, leistungsorientierten Rahmen für internationale und geflüchtete Athlet:innen als integrierter Bestandteil des Schweizer Spitzensportsystems im Taekwondo.</p>
+        <p class="body-text">Das UHP Team ist keine zweite Nationalmannschaft. Es ist eine strukturierte Erweiterung des bestehenden HUB-Modells. Ziel ist es, allen Athlet:innen, die zum Hochleistungssystem beitragen, einen fairen, transparenten und nachhaltigen Entwicklungsrahmen zu bieten. Nationalität trennt hier nicht – gemeinsame Leistungskultur verbindet.</p>
+        
+        <!-- UHP Schafft Card -->
+        <div class="info-card border-top-red bg-ice">
+          <h3 class="card-title">Das UHP Team schafft:</h3>
+          <ul class="card-list">
+            <li>Eine transparente, leistungsbasierte Aufnahme- und Entwicklungsstruktur</li>
+            <li>Individualisierte Unterstützung, die den spezifischen Bedürfnissen aller Athlet:innen Rechnung trägt</li>
+            <li>Eine Integration ins bestehende System statt eines Parallelbetriebs</li>
+            <li>Eine klare Perspektive für Athlet:innen mit olympischen Ambitionen, wo die Berechtigung besteht</li>
+          </ul>
+          <p class="card-footer-bold">Das Ziel ist nicht Separation, sondern Stärkung: Ein Hochleistungssystem, das alle Athlet:innen einschliesst, die es tragen.</p>
+        </div>
+      </div>
+      
+      <!-- Right side: title & fist stencil image -->
+      <div class="col-right col-center-all">
+        <div class="text-align-left-w-100">
+          <span class="section-tag">ZIEL</span>
+          <h2 class="section-heading">Ein Team.<br>Ohne Wenn und Aber.</h2>
+        </div>
+        <div class="stamp-container">
+          <img src="one_team_stamp.jpg" alt="One Team Fist Stencil" class="stamp-image">
+        </div>
+      </div>
+    </div>
+  </section>
 
-<!-- ═══ FÜR ATHLETINNEN ═══ -->
-<section class="section">
-  <div class="section-label">Athletinnen &amp; Athleten</div>
-  <h2 class="section-title">Für Athlet:innen.<br><em>Endlich ein fairer Anspruch.</em></h2>
-  <div class="section-body">
-    <p>Das UHP Team bietet mehr als Training – es bietet eine Karriereperspektive mit verlässlicher Infrastruktur und professioneller Betreuung.</p>
-  </div>
-  <div class="form-group">
-    <label>Vorname</label>
-    <input type="text" placeholder="Max">
-  </div>
-  <div class="form-group">
-    <label>Nachname</label>
-    <input type="text" placeholder="Mustermann">
-  </div>
-  <div class="form-group">
-    <label>E-Mail</label>
-    <input type="email" placeholder="max@example.ch">
-  </div>
-  <div class="form-group">
-    <label>Nachricht</label>
-    <textarea rows="4" placeholder="Deine Nachricht..."></textarea>
-  </div>
-  <a href="#" class="btn btn-block">Absenden</a>
-</section>
+  <!-- ═══ SECTION: ETHIK ═══ -->
+  <section id="ethik" class="section section-light section-split">
+    <div class="container split-grid">
+      <div class="col-left col-flex-start">
+        <span class="section-tag">ETHIK</span>
+        <h2 class="section-heading">Leistung und Verantwortung.<br>Kein Widerspruch.</h2>
+        <p class="bold-lead">Swiss Taekwondo bekennt sich zu einer klaren Haltung: Wer im System trainiert, soll fair behandelt werden, unabhängig vom Pass oder der Herkunft. Das UHP Team ist Ausdruck dieser Überzeugung.</p>
+        <p class="body-text">Sportliche Exzellenz und soziale Verantwortung sind keine Gegensätze. Für Swiss Taekwondo gehören sie untrennbar zusammen. Das UHP Team setzt diese Überzeugung in eine konkrete, faire und strukturierte Praxis um und stärkt damit das Fundament des gesamten Hochleistungssystems.</p>
+      </div>
+      
+      <div class="col-right col-center-all">
+        <!-- Die Grundsätze Card -->
+        <div class="info-card border-top-red bg-white shadow-card">
+          <h3 class="card-title">Die Grundsätze:</h3>
+          <ul class="card-list styled-dots">
+            <li>Ein System, eine Kultur – keine Zweiklassengesellschaft</li>
+            <li>Leistungsbasierte Aufnahme</li>
+            <li>Transparente Finanzierungstrennung</li>
+            <li>Individualisierte Unterstützung</li>
+          </ul>
+          <p class="card-footer-italic">Swiss Taekwondo is überzeugt, dass Spitzenleistung und soziale Integrität einander nicht ausschließen, sondern sich gegenseitig stärken. Das UHP Team ist der Beweis dafür.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<!-- ═══ FÜR DIE SCHWEIZ ═══ -->
-<section class="section section-dark">
-  <div class="section-label">Mission</div>
-  <h2 class="section-title section-title-white">Für die Schweiz:<br><em>stärker durch ganzheitliche Förderung.</em></h2>
-  <div class="section-body section-body-light">
-    <p>Das UHP Team gibt allen Schweizer Taekwondo-Athlet:innen – weiblich, männlich, para, alle Gewichtsklassen – die Möglichkeit, ihren Sport auf höchstem Niveau zu betreiben.</p>
-  </div>
-</section>
+  <!-- ═══ SECTION: BENEFITS ATHLETEN ═══ -->
+  <section id="benefits-athleten" class="section section-light section-split">
+    <div class="container">
+      
+      <!-- Top Split Header -->
+      <div class="split-grid">
+        <div class="col-left col-flex-start">
+          <span class="section-tag">BENEFITS | FÜR ATHLET:INNEN</span>
+          <h2 class="section-heading">Für Athlet:innen:<br>Endlich ein fairer Rahmen.</h2>
+        </div>
+        <div class="col-right text-muted-wrapper">
+          <p class="bold-lead text-dark">Geflüchtete und internationale Athlet:innen im Swiss Taekwondo System erhalten durch das UHP Team erstmals strukturierten Zugang zu Training, Wettkampf, medizinischer Betreuung und finanzieller Unterstützung.</p>
+          <p class="body-text">Das UHP Team bietet international und geflüchteten Athlet:innen, was bisher fehlte: Planungssicherheit, professionelle Unterstützung und eine klare sportliche Entwicklungsperspektive. Statt ad-hoc-Lösungen gibt es jetzt einen verlässlichen, sicheren und transparenten Rahmen, der ihren Beitrag anerkennt und ihnen ermöglicht, ihr volles Potenzial zu entfalten.</p>
+        </div>
+      </div>
+      
+      <!-- Athlete Cards Grid -->
+      <div class="athlete-grid">
+        <!-- Card 1 -->
+        <div class="athlete-card">
+          <div class="athlete-image-container">
+            <img src="athlete_1.jpg" alt="Taekwondo-Athleten im Kampf" class="athlete-image">
+          </div>
+          <div class="athlete-info">
+            <span class="athlete-team-tag">Team</span>
+            <div class="athlete-meta">bis 58 kg · 2005 | Afghanistan</div>
+            <blockquote class="athlete-quote">«Auf der Matte zählt nur, wer du bist – nicht, woher du kommst.»</blockquote>
+          </div>
+        </div>
+        
+        <!-- Card 2 -->
+        <div class="athlete-card">
+          <div class="athlete-image-container">
+            <img src="athlete_2.jpg" alt="Taekwondo-Athleten im Kampf" class="athlete-image">
+          </div>
+          <div class="athlete-info">
+            <span class="athlete-team-tag">Team</span>
+            <div class="athlete-meta">bis 58 kg · 2005 | Afghanistan</div>
+            <blockquote class="athlete-quote">«Auf der Matte zählt nur, wer du bist – nicht, woher du kommst.»</blockquote>
+          </div>
+        </div>
+        
+        <!-- Card 3 -->
+        <div class="athlete-card">
+          <div class="athlete-image-container">
+            <img src="athlete_3.jpg" alt="Taekwondo-Athlet beim Betreuer" class="athlete-image">
+          </div>
+          <div class="athlete-info">
+            <span class="athlete-team-tag">Team</span>
+            <div class="athlete-meta">bis 58 kg · 2005 | Afghanistan</div>
+            <blockquote class="athlete-quote">«Auf der Matte zählt nur, wer du bist – nicht, woher du kommst.»</blockquote>
+          </div>
+        </div>
+      </div>
 
-<!-- ═══ PARTNER ═══ -->
-<section class="section">
-  <div class="section-label">Netzwerk</div>
-  <h2 class="section-title">Unsere Partner<br><em>&amp; Träger</em></h2>
-  <div class="partner-grid">
-    <div class="partner-card">Swiss Olympic</div>
-    <div class="partner-card">Taekwondo Schweiz</div>
-    <div class="partner-card">Deutsche Taekwondo Union</div>
-    <div class="partner-card">Swiss Taekwondo</div>
-    <div class="partner-card">Nationales Zentrum</div>
-    <div class="partner-card">Partner werden</div>
-  </div>
-</section>
+      <!-- Bottom Banner Box -->
+      <div class="athlete-footer-box-wrapper">
+        <div class="athlete-footer-box border-top-red bg-white">
+          <p class="athlete-footer-text">Das UHP Team gibt Athlet:innen das, was Spitzenathlet:innen brauchen: einen Rahmen, der ihnen erlaubt, sich auf das Wesentliche zu konzentrieren: die Leistung.</p>
+        </div>
+      </div>
+      
+    </div>
+  </section>
 
-<!-- ═══ FOOTER ═══ -->
-<footer>
-  <div class="footer-logo">
-    <div class="footer-logo-icon"><span>U</span></div>
-    <span class="footer-logo-name">UHP Team</span>
-  </div>
-  <address>
-    Swiss Taekwondo<br>
-    Musterstrasse 1<br>
-    3000 Bern, Schweiz<br>
-    info@uhpteam.ch
-  </address>
-  <nav class="footer-nav">
-    <a href="#">Über das Team</a>
-    <a href="#">Leistungen &amp; Struktur</a>
-    <a href="#">Für Athletinnen &amp; Athleten</a>
-    <a href="#">Partner &amp; Sponsoren</a>
-    <a href="#">Kontakt</a>
-    <a href="#">Datenschutz</a>
-    <a href="#">Impressum</a>
-  </nav>
-  <div class="footer-bottom">
-    &copy; 2024 United High Performance Team · Swiss Taekwondo. Alle Rechte vorbehalten.
-  </div>
-</footer>
+  <!-- ═══ SECTION: BENEFITS ═══ -->
+  <section id="benefits" class="section section-white section-split">
+    <div class="container split-grid">
+      <div class="col-left text-muted-wrapper">
+        <p class="bold-lead text-dark">Das UHP Team stärkt den gesamten Schweizer Taekwondo – sportlich, ethisch und ganzheitlich. Die Schweiz positioniert sich als Vorbild für inklusiven Spitzensport.</p>
+        <p class="body-text">Starke Trainingspartner:innen machen Schweizer Athlet:innen besser. Das UHP Team sichert den Zugang zu internationalem Niveau im täglichen Trainingsbetrieb, steigert die Gesamtqualität des Schweizer Hochleistungssystems und stärkt das Ansehen von Swiss Taekwondo auf nationaler und internationaler Ebene.</p>
+      </div>
+      <div class="col-right">
+        <span class="section-tag">BENEFITS | FÜR DIE SCHWEIZ</span>
+        <h2 class="section-heading">Für die Schweiz:<br>Stärker durch Vielfalt<br>und Erfahrung.</h2>
+      </div>
+    </div>
+  </section>
 
+  <!-- ═══ SECTION: ENGAGEMENT / PARTNER (Red Background) ═══ -->
+  <section id="engagement" class="section-red">
+    <div class="container">
+      <span class="section-tag text-light-grey">NEWSLETTER & ENGAGEMENT</span>
+      <h2 class="section-heading text-white">Unsere Partner & Träger</h2>
+      
+      <div class="partner-grid">
+        <!-- Card 1 -->
+        <div class="partner-card">
+          <div class="partner-header">
+            <img src="taekwondo_bern_logo.png" alt="Leistungszentrum Bern Logo" class="partner-logo-img">
+            <div class="partner-web">taekwondobern.ch</div>
+          </div>
+          <h3 class="partner-title">Leistungszentrum Bern</h3>
+          <p class="partner-desc">Initiator & Leistungszentrum Taekwondo Schweiz</p>
+        </div>
+        
+        <!-- Card 2 -->
+        <div class="partner-card">
+          <div class="partner-header">
+            <img src="uhp-logo.png" alt="Coubertin meets Dunant Logo" class="partner-logo-img">
+            <div class="partner-web">coubertin-meets-dunant.ch</div>
+          </div>
+          <h3 class="partner-title">Coubertin meets Dunant</h3>
+          <p class="partner-desc">Partner & Stiftung im Bereich der Sportförderung</p>
+        </div>
+        
+        <!-- Card 3 -->
+        <div class="partner-card">
+          <div class="partner-header">
+            <img src="uhp-logo.png" alt="Swiss Taekwondo Logo" class="partner-logo-img">
+            <div class="partner-web">taekwondo.ch</div>
+          </div>
+          <h3 class="partner-title">Swiss Taekwondo</h3>
+          <p class="partner-desc">Träger & Nationaler Verband</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT FORM & FOOTER (Black Background) ═══ -->
+  <section id="kontakt" class="section-contact-footer">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Left Side: Logo & Initiative Text -->
+        <div class="contact-left-col">
+          <div class="contact-logo-box">
+            <img src="uhp-logo.png" alt="Swiss UHP Team Logo" class="contact-logo-img">
+            <span class="contact-logo-tagline">Taekwondo For All</span>
+          </div>
+          <div class="initiative-tag">Eine Initiative des Taekwondo Bern</div>
+        </div>
+        
+        <!-- Right Side: Form -->
+        <div class="contact-right-col">
+          <form class="contact-form" action="#" method="POST" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="vorname">Vorname</label>
+                <input type="text" id="vorname" name="vorname" placeholder="Max" required>
+              </div>
+              <div class="form-group">
+                <label for="nachname">Nachname</label>
+                <input type="text" id="nachname" name="nachname" placeholder="Muster" required>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="organisation">Organisation (optional)</label>
+              <input type="text" id="organisation" name="organisation" placeholder="z.B. Swiss Taekwondo">
+            </div>
+            
+            <div class="form-group">
+              <label for="email">E-Mail-Adresse</label>
+              <input type="email" id="email" name="email" placeholder="max.muster@mail.ch" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="nachricht">Ihre Nachricht</label>
+              <textarea id="nachricht" name="nachricht" rows="4" placeholder="Ich interessiere mich für das UHP Team und möchte..." required></textarea>
+            </div>
+            
+            <div class="checkbox-group">
+              <div class="checkbox-item">
+                <input type="checkbox" id="privacy" name="privacy" required>
+                <label for="privacy">Ich stimme der Datenschutzrichtlinie zu (kein Spam).</label>
+              </div>
+              <div class="checkbox-item">
+                <input type="checkbox" id="newsletter" name="newsletter">
+                <label for="newsletter">Ich möchte den Newsletter abonnieren.</label>
+              </div>
+            </div>
+            
+            <div class="form-submit-container">
+              <button type="submit" class="btn btn-red-submit">Nachricht senden</button>
+              <button type="button" class="scroll-up-btn" id="scrollUpBtn" aria-label="Nach oben scrollen">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="12" y1="19" x2="12" y2="5"></line>
+                  <polyline points="5 12 12 5 19 12"></polyline>
+                </svg>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+      
+      <!-- Footer Bottom -->
+      <hr class="footer-divider">
+      <div class="footer-bottom-grid">
+        <div class="footer-links">
+          <a href="#">Datenschutz</a>
+          <a href="#">Impressum</a>
+          <a href="#">AGB</a>
+        </div>
+        <div class="footer-credit">
+          Umgesetzt mit Sportgeist & Leidenschaft durch die SBW Mediamatik Sport, St. Gallen
+        </div>
+        <div class="footer-copy">
+          &copy; 2026 Swiss Taekwondo Refugee Team
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mobile Overlay Backdrop -->
+  <div class="menu-backdrop" id="menuBackdrop"></div>
+
+  <script src="script.js"></script>
 </body>
 </html>
